@@ -1,0 +1,20 @@
+{
+  "name": "flask_requests_logging",
+  "package": "flask-requests-logging",
+  "version": "1.0.0",
+  "title": "مكتبة flask_requests_logging للغة APL",
+  "description": "مكتبة flask_requests_logging للغة APL. كلمات عربية للغة APL تلف حزمة flask_requests_logging.",
+  "entry": "flask_requests_logging_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flask-requests-logging"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_requests_logging"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_requests_logging"
+}
